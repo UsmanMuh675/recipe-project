@@ -1,0 +1,253 @@
+/* ========== GLOBAL STYLES (Reset & Base) ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fef7e0;
+    padding: 30px 20px;
+    line-height: 1.5;
+}
+
+/* Main container */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    border: 1px solid #f0dbaa;
+}
+
+/* ========== HEADER STYLES ========== */
+.recipe-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #ffe0b5;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #c46b1a;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.tagline {
+    color: #8b6946;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.info-box {
+    background-color: #fff5e6;
+    padding: 12px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.info-item {
+    background-color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    color: #a05e1a;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+/* HOVER EFFECT on info items (Requirement 5) */
+.info-item:hover {
+    background-color: #ffe0b5;
+    transform: scale(1.05);
+}
+
+/* ========== LAYOUT - FLEXBOX (Requirement 3) ========== */
+.recipe-content {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+/* Left column - Ingredients */
+.ingredients-column {
+    flex: 1;
+    min-width: 200px;
+    background-color: #fffaf2;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #f5e2c1;
+}
+
+/* Right column - Instructions */
+.instructions-column {
+    flex: 2;
+    min-width: 250px;
+    background-color: #fffaf2;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #f5e2c1;
+}
+
+/* Section titles */
+h2 {
+    color: #c46b1a;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #ffe0b5;
+}
+
+/* Ingredients list styling */
+.ingredients-list {
+    list-style: none;
+}
+
+.ingredients-list li {
+    padding: 8px 0;
+    padding-left: 25px;
+    position: relative;
+    border-bottom: 1px dotted #ffe0b5;
+    transition: all 0.2s ease;
+}
+
+.ingredients-list li:last-child {
+    border-bottom: none;
+}
+
+.ingredients-list li::before {
+    content: "✓";
+    color: #c46b1a;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* HOVER EFFECT on ingredients (Requirement 5) */
+.ingredients-list li:hover {
+    background-color: #fff0e0;
+    padding-left: 30px;
+}
+
+/* Instructions list styling */
+.instructions-list {
+    padding-left: 25px;
+}
+
+.instructions-list li {
+    padding: 8px 0;
+    margin-bottom: 5px;
+    color: #3a2a1a;
+    transition: all 0.2s ease;
+}
+
+.instructions-list li::marker {
+    color: #c46b1a;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* HOVER EFFECT on instructions (Requirement 5) */
+.instructions-list li:hover {
+    background-color: #fff0e0;
+    padding-left: 5px;
+}
+
+/* ========== TIP BOX (Styling Details - Borders, background) ========== */
+.tip-box {
+    background-color: #fff0db;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 20px;
+    border-left: 5px solid #c46b1a;
+    transition: all 0.2s ease;
+}
+
+.tip-box:hover {
+    background-color: #ffe8d4;
+    transform: translateX(3px);
+}
+
+.tip-box p {
+    color: #7a521c;
+    font-size: 0.9rem;
+}
+
+.tip-box strong {
+    color: #c46b1a;
+}
+
+/* ========== EXTRA SECTION (Creativity) ========== */
+.extra-section {
+    background: linear-gradient(135deg, #fff5e6, #fffaf0);
+    padding: 18px;
+    border-radius: 15px;
+    margin-top: 20px;
+    text-align: center;
+    border: 1px solid #f0dbaa;
+    transition: all 0.2s ease;
+}
+
+.extra-section:hover {
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.extra-section h3 {
+    color: #c46b1a;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.extra-section p {
+    color: #6b4c28;
+    font-size: 0.9rem;
+}
+
+/* ========== FOOTER ========== */
+.footer {
+    margin-top: 30px;
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #ffe0b5;
+    color: #b8884d;
+    font-size: 0.8rem;
+}
+
+.github-note {
+    font-size: 0.7rem;
+    margin-top: 5px;
+    opacity: 0.8;
+}
+
+/* ========== RESPONSIVE DESIGN (works on phones too) ========== */
+@media (max-width: 700px) {
+    .container {
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 1.8rem;
+    }
+    
+    .info-box {
+        gap: 10px;
+    }
+    
+    .info-item {
+        font-size: 0.75rem;
+    }
+    
+    .recipe-content {
+        gap: 20px;
+    }
